@@ -37,6 +37,5 @@ The dataset contains information about used cars such as:
 - RMSE
 - R² Score
 
-## Output
-The model predicts the selling price of a car and saves the trained model as:
-car_price_prediction_model.pkl
+
+
